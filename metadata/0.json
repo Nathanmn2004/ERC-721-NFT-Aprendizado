@@ -1,0 +1,15 @@
+{
+  "name": "Meu NFT #0",
+  "description": "NFT ERC-721 criado utilizando Solidity e Foundry.",
+  "image": "ipfs://bafkreieierpk2swij2467wal2hvc6oyw6rpucwkfpop6ljaglnoimv5c6y",
+  "attributes": [
+    {
+      "trait_type": "Categoria",
+      "value": "Acadêmico"
+    },
+    {
+      "trait_type": "Número",
+      "value": 0
+    }
+  ]
+}
